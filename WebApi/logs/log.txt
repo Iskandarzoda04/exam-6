@@ -1,0 +1,129 @@
+2026-05-16 15:35:23.614 +05:00 [INF] Now listening on: http://localhost:5169
+2026-05-16 15:35:23.632 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-16 15:35:23.633 +05:00 [INF] Hosting environment: Development
+2026-05-16 15:35:23.635 +05:00 [INF] Content root path: C:\Users\user\Desktop\exam 6\WebApi
+2026-05-16 15:35:49.618 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger - null null
+2026-05-16 15:35:49.759 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The constraint reference ' int' could not be resolved to a type. Register the constraint type with 'Microsoft.AspNetCore.Routing.RouteOptions.ConstraintMap'.
+   at Microsoft.AspNetCore.Routing.DefaultParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CachingParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidate(Endpoint endpoint, Int32 score)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidates(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.Build()
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher.CreateMatcher(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.DataSourceDependentCache`1.Initialize()
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher..ctor(EndpointDataSource dataSource, Lifetime lifetime, Func`1 matcherBuilderFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherFactory.CreateMatcher(EndpointDataSource dataSource)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.InitializeCoreAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.<Invoke>g__AwaitMatcher|10_0(EndpointRoutingMiddleware middleware, HttpContext httpContext, Task`1 matcherTask)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-16 15:35:49.945 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger - 500 null text/html; charset=utf-8 332.6476ms
+2026-05-16 15:35:50.136 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/favicon.ico - null null
+2026-05-16 15:35:50.151 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The constraint reference ' int' could not be resolved to a type. Register the constraint type with 'Microsoft.AspNetCore.Routing.RouteOptions.ConstraintMap'.
+   at Microsoft.AspNetCore.Routing.DefaultParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CachingParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidate(Endpoint endpoint, Int32 score)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidates(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.Build()
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher.CreateMatcher(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.DataSourceDependentCache`1.Initialize()
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher..ctor(EndpointDataSource dataSource, Lifetime lifetime, Func`1 matcherBuilderFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherFactory.CreateMatcher(EndpointDataSource dataSource)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.InitializeCoreAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.<Invoke>g__AwaitMatcher|10_0(EndpointRoutingMiddleware middleware, HttpContext httpContext, Task`1 matcherTask)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-16 15:35:50.201 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/favicon.ico - 500 null text/plain; charset=utf-8 74.3631ms
+2026-05-16 15:36:32.003 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger - null null
+2026-05-16 15:36:32.036 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The constraint reference ' int' could not be resolved to a type. Register the constraint type with 'Microsoft.AspNetCore.Routing.RouteOptions.ConstraintMap'.
+   at Microsoft.AspNetCore.Routing.DefaultParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CachingParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidate(Endpoint endpoint, Int32 score)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidates(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.Build()
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher.CreateMatcher(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.DataSourceDependentCache`1.Initialize()
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher..ctor(EndpointDataSource dataSource, Lifetime lifetime, Func`1 matcherBuilderFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherFactory.CreateMatcher(EndpointDataSource dataSource)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.InitializeCoreAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.<Invoke>g__AwaitMatcher|10_0(EndpointRoutingMiddleware middleware, HttpContext httpContext, Task`1 matcherTask)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-16 15:36:32.235 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger - 500 null text/html; charset=utf-8 231.7468ms
+2026-05-16 15:36:32.345 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/favicon.ico - null null
+2026-05-16 15:36:32.355 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The constraint reference ' int' could not be resolved to a type. Register the constraint type with 'Microsoft.AspNetCore.Routing.RouteOptions.ConstraintMap'.
+   at Microsoft.AspNetCore.Routing.DefaultParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CachingParameterPolicyFactory.Create(RoutePatternParameterPart parameter, String inlineText)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidate(Endpoint endpoint, Int32 score)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.CreateCandidates(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.AddNode(DfaNode node, DfaState[] states, Int32 exitDestination)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherBuilder.Build()
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher.CreateMatcher(IReadOnlyList`1 endpoints)
+   at Microsoft.AspNetCore.Routing.DataSourceDependentCache`1.Initialize()
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DataSourceDependentMatcher..ctor(EndpointDataSource dataSource, Lifetime lifetime, Func`1 matcherBuilderFactory)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcherFactory.CreateMatcher(EndpointDataSource dataSource)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.InitializeCoreAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.<Invoke>g__AwaitMatcher|10_0(EndpointRoutingMiddleware middleware, HttpContext httpContext, Task`1 matcherTask)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-16 15:36:32.392 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/favicon.ico - 500 null text/plain; charset=utf-8 46.725ms
+2026-05-16 15:38:12.867 +05:00 [INF] Application is shutting down...
+2026-05-16 15:38:19.513 +05:00 [INF] Now listening on: http://localhost:5169
+2026-05-16 15:38:19.529 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-16 15:38:19.533 +05:00 [INF] Hosting environment: Development
+2026-05-16 15:38:19.534 +05:00 [INF] Content root path: C:\Users\user\Desktop\exam 6\WebApi
+2026-05-16 15:38:36.691 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger - null null
+2026-05-16 15:38:36.848 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger - 301 0 null 159.2507ms
+2026-05-16 15:38:36.990 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/index.html - null null
+2026-05-16 15:38:37.157 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/index.html - 200 null text/html;charset=utf-8 169.9668ms
+2026-05-16 15:38:37.216 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/swagger-ui.css - null null
+2026-05-16 15:38:37.244 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/index.css - null null
+2026-05-16 15:38:37.246 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/index.js - null null
+2026-05-16 15:38:37.248 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/swagger-ui-bundle.js - null null
+2026-05-16 15:38:37.249 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/swagger-ui-standalone-preset.js - null null
+2026-05-16 15:38:37.290 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/index.css - 200 152 text/css 45.6734ms
+2026-05-16 15:38:37.290 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/swagger-ui.css - 200 26479 text/css 74.2117ms
+2026-05-16 15:38:37.328 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/index.js - 200 null application/javascript;charset=utf-8 81.6114ms
+2026-05-16 15:38:37.386 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 137.1194ms
+2026-05-16 15:38:37.436 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/swagger-ui-bundle.js - 200 418181 text/javascript 187.6068ms
+2026-05-16 15:38:37.691 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/v1/swagger.json - null null
+2026-05-16 15:38:37.721 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/swagger/favicon-32x32.png - null null
+2026-05-16 15:38:38.038 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/favicon-32x32.png - 200 628 image/png 316.814ms
+2026-05-16 15:38:38.333 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 641.7833ms
+2026-05-16 15:38:50.970 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5169/api/bookings - null null
+2026-05-16 15:38:51.067 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-05-16 15:38:52.392 +05:00 [INF] Executing endpoint 'WebApi.Controller.BookingController.GetAll (WebApi)'
+2026-05-16 15:38:52.458 +05:00 [INF] Route matched with {action = "GetAll", controller = "Booking"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Domain.Booking]] GetAll() on controller WebApi.Controller.BookingController (WebApi).
+2026-05-16 15:38:52.976 +05:00 [INF] Getting all bookings
+2026-05-16 15:38:53.607 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Domain.Booking, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-16 15:38:53.689 +05:00 [INF] Executed action WebApi.Controller.BookingController.GetAll (WebApi) in 1216.8069ms
+2026-05-16 15:38:53.693 +05:00 [INF] Executed endpoint 'WebApi.Controller.BookingController.GetAll (WebApi)'
+2026-05-16 15:38:53.701 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5169/api/bookings - 200 null application/json; charset=utf-8 2731.4618ms
+2026-05-16 15:40:05.080 +05:00 [INF] Application is shutting down...
